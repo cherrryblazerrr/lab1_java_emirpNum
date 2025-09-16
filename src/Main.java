@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        int n = 2000;
+        int n = 1000;
         int count = countEmirp(n);
         System.out.println("Кількість надпростих чисел до " + n + ": " + count);
     }
